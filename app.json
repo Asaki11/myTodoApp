@@ -18,7 +18,8 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.qqtodo.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -28,6 +29,12 @@
         "projectId": "29b1b09d-31fd-41f1-8d3c-1336c261dac0"
       }
     },
-    "owner": "meowuwu"
+    "owner": "meowuwu",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/29b1b09d-31fd-41f1-8d3c-1336c261dac0"
+    }
   }
 }
